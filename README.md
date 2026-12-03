@@ -11,18 +11,9 @@
 `NHSBSA` &nbsp;•&nbsp; `Ex-Capgemini Invent` &nbsp;•&nbsp; `Ex-Deloitte`
 
 <p>
-  <a href="https://vercel.app"><img src="https://shields.io" alt="Live Demo: AI Role Agents" /></a>
-  <a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn" /></a>
+  <a href="https://[vercel.app](https://ai-role-agents.vercel.app/)"><img src="https://shields.io" alt="Live App: AI Role Agents" /></a>
+  <a href="https://linkedin.com/in/mujeeb-mohammed"><img src="https://shields.io" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@mujzAgenticAIDelivery"><img src="https://shields.io" alt="YouTube" /></a>
-</p>
-
-<p>
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="FastAPI" />
-  <img src="https://shields.io" alt="Qdrant RAG" />
-  <img src="https://shields.io" alt="Multi-Agent Systems" />
-  <img src="https://shields.io" alt="AI Governance and Evals" />
-  <img src="https://shields.io" alt="SAFe 6.0 and GDS" />
 </p>
 
 </div>
@@ -35,7 +26,7 @@ I bridge **enterprise-scale Agile delivery and digital transformation** across t
 
 ---
 
-### 🚀 Featured Production Build: [AI Role Agents](https://github.com)
+### 🚀 Featured Production Build: [AI Role Agents]([https://github.com](https://github.com/MujeebMohammed-Gits/ai-role-agents))
 
 An enterprise multi-agent advisory platform replacing generic chat with **12 domain-specialist AI personas** (Delivery Management, Programme Management, Product, SRE, DevOps) — live at **[ai-role-agents.vercel.app](https://vercel.app)**.
 
