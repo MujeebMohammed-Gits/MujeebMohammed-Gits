@@ -6,7 +6,7 @@
 
 # Mujeeb Mohammed
 
-**AI-Enabled Enterprise Agile Delivery Leader • Agentic AI Systems Architect**
+**AI-Enabled Enterprise Agile Delivery Leader • Agentic AI & Generative AI Systems**
 
 `NHSBSA` &nbsp;•&nbsp; `Ex-Capgemini Invent` &nbsp;•&nbsp; `Ex-Deloitte`
 
