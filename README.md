@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://ai-role-agents.vercel.app/"><img src="https://shields.io" alt="Live App: AI Role Agents" /></a>
-  <a href="https://linkedin.com/in/mujeeb-mohammed"><img src="https://shields.io" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mujeeb-mohammed/"><img src="https://shields.io+" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@mujzAgenticAIDelivery"><img src="https://shields.io" alt="YouTube" /></a>
 </p>
 
