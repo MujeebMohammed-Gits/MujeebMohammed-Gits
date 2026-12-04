@@ -1,10 +1,7 @@
 <div align="center">
 
-<img src="./MujzAI.jpg" alt="Mujeeb Mohammed — AI-Enabled Enterprise Agile Delivery & Transformation" width="100%" />
 
-<br/><br/>
-
-# Mujeeb Mohammed
+Hi, I'm **Mujeeb Mohammed** 👋
 
 **AI-Enabled Enterprise Agile Delivery Leader • Agentic AI & Generative AI Systems**
 
